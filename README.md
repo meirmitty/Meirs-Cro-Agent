@@ -2,6 +2,24 @@
 
 A LangGraph-based agent that analyzes competitor websites and generates actionable A/B test recommendations for conversion rate optimization.
 
+## Quick Start
+
+```bash
+# Clone the repository (if from remote)
+git clone <repository-url>
+cd cro-recommendation-agent
+
+# Install dependencies
+npm install
+
+# Set up environment variables
+cp .env.example .env
+# Edit .env with your API keys
+
+# Run the agent
+npm run dev <targetUrl> <competitor1> <competitor2> <competitor3>
+```
+
 ## Features
 
 - Analyzes target website and 3 competitor websites
