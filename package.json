@@ -1,0 +1,28 @@
+{
+  "name": "meirs-cro-agent",
+  "version": "1.0.0",
+  "description": "CRO Recommendation Agent using LangGraph",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts  https://il.iherb.com  https://www.vitacost.com/international https://www.mayven.co.il/ https://www.myvitamins.com/"
+  },
+  "keywords": ["cro", "langgraph", "ab-testing", "recommendations"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/langgraph": "^0.2.16",
+    "@langchain/core": "^0.3.15",
+    "@langchain/openai": "^0.3.8",
+    "@tavily/core": "^0.3.0",
+    "dotenv": "^16.4.5",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0"
+  }
+}
